@@ -1,0 +1,18 @@
+{
+  "name": "Metro Rush Legends",
+  "short_name": "Metro Rush",
+  "description": "A colorful 3D endless runner optimized for mobile browsers and Poki publishing.",
+  "start_url": "/",
+  "display": "fullscreen",
+  "background_color": "#111827",
+  "theme_color": "#111827",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

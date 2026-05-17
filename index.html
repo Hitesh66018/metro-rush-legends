@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#111827" />
+    <meta name="description" content="Metro Rush Legends, a fast 3D endless runner built for browser and Poki deployment." />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" href="/icons/icon.svg" />
+    <title>Metro Rush Legends</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game"></canvas>
+      <div id="hud" class="hud hidden">
+        <div class="hud-pill"><span>Coins</span><b id="coins">0</b></div>
+        <div class="hud-pill"><span>Distance</span><b id="distance">0m</b></div>
+        <div class="hud-pill mission"><span id="missionTracker">Daily: collect coins</span><b id="combo">x1</b></div>
+        <div id="powerups" class="powerups"></div>
+      </div>
+      <section id="menu" class="panel screen active">
+        <div class="brand">
+          <p>Season 01: Neon Transit</p>
+          <h1>Metro Rush Legends</h1>
+        </div>
+        <div class="menu-grid">
+          <button id="playBtn" class="primary">Play</button>
+          <button data-view="shop">Shop</button>
+          <button data-view="missions">Missions</button>
+          <button data-view="leaderboard">Leaderboards</button>
+          <button data-view="rewards">Daily Rewards</button>
+          <button data-view="settings">Settings</button>
+        </div>
+        <div class="profile-strip">
+          <span id="playerLevel">Level 1</span>
+          <span id="wallet">0 coins · 0 gems</span>
+          <span id="eventBadge">Weekend double coins ready</span>
+        </div>
+      </section>
+      <section id="drawer" class="panel drawer hidden">
+        <button id="closeDrawer" class="icon">×</button>
+        <h2 id="drawerTitle">Shop</h2>
+        <div id="drawerContent"></div>
+      </section>
+      <section id="gameOver" class="panel screen hidden">
+        <h2>Run Complete</h2>
+        <div class="results">
+          <span>Score <b id="finalScore">0</b></span>
+          <span>Coins <b id="finalCoins">0</b></span>
+          <span>Best <b id="bestScore">0</b></span>
+        </div>
+        <div class="menu-grid">
+          <button id="reviveBtn" class="primary">Reward Ad Revive</button>
+          <button id="againBtn">Play Again</button>
+          <button id="shareBtn">Share Score</button>
+          <button id="homeBtn">Main Menu</button>
+        </div>
+      </section>
+      <div id="toast" class="toast hidden"></div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
